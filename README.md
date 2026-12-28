@@ -11,7 +11,8 @@ Until custom DNS is configured, the public URL is [https://dualsubstrate.github.
 - Sibling checkouts linked by `go run ./cmd/link-providers`:
   - `../../../ai/content-pipelines`
   - `../../../ai/content-pipelines-mcp`
-- Git submodules: `themes/LoveIt`, `.cursor/packs/shared`
+- Git submodule: `themes/LoveIt`
+- To edit with Cursor: the `cursor-packs` plugin, which supplies the shared rules and skills (`.cursor/` holds only this site's own)
 
 ```bash
 git submodule update --init --recursive
