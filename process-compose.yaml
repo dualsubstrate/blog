@@ -1,7 +1,8 @@
 # Hugo drafts+future, content-pipelines MCP, carousel-save.
 # Start: go tool task serve (Hugo http://127.0.0.1:28492/)
 # Requires process-compose, hugo, and go on PATH.
-# User-level MCP config supplies PIPELINES_BIN / PIPELINES_DIR and credential refs.
+# Ports 28492, 3858 and 3859, so this runs beside the Behaviour Engineering site (1313, 3848, 3849).
+# The essay screens use the DSS key from the keychain and pipelines-proxy on 3860 (see internal/servectl/mcp.go).
 # Go processes use `go tool wgo` so they rebuild when .go files change (MCP via serve-ctl mcp).
 
 version: "0.5"
@@ -20,7 +21,7 @@ processes:
       timeout_seconds: 10
 
   carousel-save:
-    command: go run ./cmd/serve-ctl wrap go tool wgo run ./cmd/carousel-save -addr 127.0.0.1:3848 -root .
+    command: go run ./cmd/serve-ctl wrap go tool wgo run ./cmd/carousel-save -addr 127.0.0.1:3858 -root .
     availability:
       restart: on_failure
       backoff_seconds: 2

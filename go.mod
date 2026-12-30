@@ -22,6 +22,7 @@ require (
 	github.com/mattn/go-isatty v0.0.24
 	github.com/stretchr/testify v1.12.1
 	github.com/yuin/goldmark v1.7.13
+	github.com/zalando/go-keyring v0.2.6
 	golang.org/x/image v0.45.0
 	golang.org/x/net v0.59.0
 	gopkg.in/yaml.v3 v3.0.1
@@ -359,7 +360,6 @@ require (
 	github.com/yeya24/promlinter v0.3.0 // indirect
 	github.com/yhat/scrape v0.0.0-20161128144610-24b7890b0945 // indirect
 	github.com/ykadowak/zerologlint v0.1.5 // indirect
-	github.com/zalando/go-keyring v0.2.6 // indirect
 	github.com/zeebo/xxh3 v1.1.0 // indirect
 	gitlab.com/bosi/decorder v0.4.2 // indirect
 	go-simpler.org/musttag v0.14.0 // indirect

@@ -19,7 +19,7 @@ import (
 func main() {
 	log.SetFlags(log.LstdFlags | log.Lshortfile)
 
-	addr := flag.String("addr", "127.0.0.1:3848", "listen address (loopback only)")
+	addr := flag.String("addr", "127.0.0.1:3858", "listen address (loopback only)")
 	root := flag.String("root", ".", "repository root")
 	flag.Parse()
 
