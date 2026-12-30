@@ -12,7 +12,7 @@ tool (
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/behaviorengineering/operatorconfig v0.1.1
+	github.com/behaviorengineering/operatorconfig v0.1.3
 	github.com/behaviorengineering/strop v0.5.13
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/huh v1.0.0
