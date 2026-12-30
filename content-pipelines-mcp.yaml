@@ -1,7 +1,11 @@
+# DSS essay screens. The Behaviour Engineering screens use 3849; keep this on its own port.
 site_root: .
 checkout_dir: tmp/pipelines-review
 essay_workspace_dir: tmp/essay-workspaces
 essay_content_forms_path: data/essay-content-forms.yaml
 review_pipeline: essays
-mcp_listen: 127.0.0.1:3849
+mcp_listen: 127.0.0.1:3859
 ui_dev: true
+# The local pipelines program opens the Behaviour Engineering database, so DSS never runs it.
+pipelines_bin: scripts/no-local-pipelines.sh
+pipelines_dir: .

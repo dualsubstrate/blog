@@ -192,7 +192,7 @@ tasks:
   carousel-save:
     desc: Local API for studio carousel.json saves
     cmds:
-      - go run ./cmd/carousel-save -addr 127.0.0.1:3848 -root .
+      - go run ./cmd/carousel-save -addr 127.0.0.1:3858 -root .
 
   motif-editor:
     desc: Local motif mask editor on :3847

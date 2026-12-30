@@ -28,7 +28,9 @@ GOWORK=off go tool task hugo
 GOWORK=off go tool task serve   # process-compose TUI; supervisor on tmp/process-compose.sock (not TCP :8080)
 ```
 
-Local site URL when using `serve`: **http://127.0.0.1:28492/** (Hugo default :1313 is used by the Behaviour Engineering site). Carousel-save and essays MCP still use **:3848** and **:3849**; run only one full `serve` stack at a time if both repos need MCP.
+Local site URL when using `serve`: **http://127.0.0.1:28492/** (Hugo default :1313 is used by the Behaviour Engineering site). Carousel-save and the essay screens use **:3858** and **:3859**, so this stack can run beside the Behaviour Engineering one (:3848 and :3849).
+
+The essay screens need `pipelines-proxy` on **:3860** (`go tool task serve` in content-pipelines) and the DSS key in the keychain (service `content-pipelines-mcp`, account `DSS_PIPELINES_API_TOKEN`). They never run the local `pipelines` program.
 
 Hugo only (no MCP/carousel):
 
