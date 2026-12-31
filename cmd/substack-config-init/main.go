@@ -25,7 +25,7 @@ func main() {
 		os.Exit(1)
 	}
 	if written {
-		fmt.Fprintln(os.Stderr, "Wrote user substack.json under ~/.config/behaviour-engineering/")
+		fmt.Fprintln(os.Stderr, "Wrote user substack.json under ~/.config/dualsubstrate/")
 	} else {
 		fmt.Fprintln(os.Stderr, "User substack.json already exists (use --force to overwrite)")
 	}

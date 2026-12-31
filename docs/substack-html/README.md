@@ -24,6 +24,7 @@ From the repo root (with direnv loaded or Chrome profile set):
 
 - **Spanish (overlay publication):** `go tool task sb-es`
   Runs with **`-config-global substack.json`** and **`-config substack.overlay.es.json`**, using the same **`POST`** default or override for **`index.es.md`**, unless **`SUBSTACK_IN_ES`** is set from the command line or environment.
+  DSS has no Spanish publication yet, so the overlay leaves **`publication_subdomain`** empty and the command stops before opening a browser. Set it once the publication exists.
   The matching English overlay is **`substack.overlay.en.json`**. Run `go tool task substack-draft SUBSTACK_LANG=en`.
 
 ### direnv (`.envrc`)
