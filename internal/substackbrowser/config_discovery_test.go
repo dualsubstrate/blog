@@ -11,7 +11,7 @@ import (
 
 func TestResolveSubstackConfigPath_prefersUserConfig(t *testing.T) {
 	root := t.TempDir()
-	userDir := filepath.Join(root, "behaviour-engineering")
+	userDir := filepath.Join(root, "dualsubstrate")
 	require.NoError(t, os.MkdirAll(userDir, 0o700))
 	userFile := filepath.Join(userDir, "substack.json")
 	require.NoError(t, os.WriteFile(userFile, []byte("{}"), 0o600))

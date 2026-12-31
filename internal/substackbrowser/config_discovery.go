@@ -9,7 +9,7 @@ import (
 	"github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
 )
 
-const substackConfigApp = "behaviour-engineering"
+const substackConfigApp = "dualsubstrate"
 
 func substackOperatorConfigOptions(configFlagPath string) operatorconfig.Options {
 	opts := operatorconfig.Options{
@@ -32,7 +32,7 @@ func substackConfigExtraPaths() []string {
 }
 
 // ResolveSubstackConfigPath discovers the Substack JSON config file.
-// Order: SUBSTACK_CONFIG, ~/.config/behaviour-engineering/substack.json, then repo fallbacks.
+// Order: SUBSTACK_CONFIG, ~/.config/dualsubstrate/substack.json, then repo fallbacks.
 func ResolveSubstackConfigPath(configFlagPath string) (string, error) {
 	return operatorconfig.ResolveConfigPath(substackOperatorConfigOptions(configFlagPath))
 }
@@ -46,7 +46,7 @@ func DefaultLocalConfigPath() string {
 	return "substack.json"
 }
 
-// InitUserSubstackConfig writes ~/.config/behaviour-engineering/substack.json when missing.
+// InitUserSubstackConfig writes ~/.config/dualsubstrate/substack.json when missing.
 func InitUserSubstackConfig(example []byte, force bool) (bool, error) {
 	return operatorconfig.InitUserConfig(substackOperatorConfigOptions(""), example, force)
 }

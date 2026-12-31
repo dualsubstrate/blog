@@ -1,9 +1,9 @@
 {
   "substack_browser": {
-    "publication_subdomain": "behaviorengineering",
+    "publication_subdomain": "dualsubstrate",
     "post_editor_url": "",
-    "writer_home_url_override": "https://behaviorengineering.substack.com/publish/home",
-    "new_article_direct_url": "https://behaviorengineering.substack.com/publish/post?type=newsletter"
+    "writer_home_url_override": "",
+    "new_article_direct_url": ""
   },
   "substack_editor": {
     "category_browse_button_label": "Browse category",
