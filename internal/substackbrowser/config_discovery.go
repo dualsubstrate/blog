@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	"github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 )
 
 const substackConfigApp = "dualsubstrate"
